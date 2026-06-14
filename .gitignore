@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+*.log
+public/data/raw/
+public/data/*.bin.gz
+public/data/*.json
+public/data/asteroids-index-*.json
